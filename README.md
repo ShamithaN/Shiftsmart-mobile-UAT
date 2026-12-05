@@ -1,16 +1,39 @@
-# shiftsmart
+# ShiftSmart Mobile (UAT)
 
-A new Flutter project.
+ShiftSmart is a Flutter mobile client for workforce scheduling and operations. This repository contains the UAT build variant.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+The codebase includes employee and manager flows and models for shifts, attendance, jobs, sites, leave requests, employee profiles, chat, and notifications. Firebase Messaging and local notifications are integrated for notification handling.
 
-A few resources to get you started if this is your first Flutter project:
+## Requirements
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter SDK and Dart SDK compatible with `pubspec.yaml`
+- Android Studio or Xcode for the platform you plan to run
+- The Firebase project configuration and environment values required by your deployment
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run locally
+
+```bash
+flutter pub get
+flutter run
+```
+
+Run the test suite with:
+
+```bash
+flutter test
+```
+
+## Configuration
+
+Set up the required Firebase platform files and local environment configuration before launching the app. Do not commit credentials, private keys, or production secrets. Use test/UAT service endpoints and accounts for this build variant.
+
+## Project structure
+
+- `lib/models/` — workforce and scheduling data models
+- `lib/providers/` — app state providers
+- `lib/screens/` and `lib/widgets/` — application screens and UI
+- `assets/` — app assets and map styling
+- `test/` — Flutter tests
+
